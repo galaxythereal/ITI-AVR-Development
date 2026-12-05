@@ -1,0 +1,14 @@
+# Build output
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.map
+*.lss
+*.eep
+# Eclipse workspace state
+.metadata/
+RemoteSystemsTempFiles/
+.settings/

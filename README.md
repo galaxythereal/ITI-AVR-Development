@@ -1,7 +1,6 @@
-# AVR development (ITI Embedded Systems)
+# AVR development
 
-Projects from the Information Technology Institute's embedded systems programme, written in C
-for the **ATmega32** (8 MHz) with a layered driver architecture:
+Drivers and projects in C for the **ATmega32** (8 MHz), with a layered driver architecture:
 
 | Layer | Contents |
 | --- | --- |
